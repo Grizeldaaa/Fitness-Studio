@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitLife Studio</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* Body and General Layout */
+    body {
+      background-color: #f4f7f9;
+      color: #333;
+      line-height: 1.6;
+      text-align: center; /* Centers all text globally */
+    }
+
+    /* Header */
+    header {
+      background: #1e90ff;
+      color: white;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      padding: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1e90ff;
+    }
+
+    /* Sections */
+    .content {
+      padding: 2rem;
+    }
+
+    /* Workout Cards */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 1.5rem;
+      width: 250px;
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #1e90ff;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Table Styles */
+    table {
+      width: 80%;
+      margin: 1.5rem auto;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+    }
+
+    th {
+      background: #1e90ff;
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FitLife Studio</h1>
+    <p>Train Smart. Live Strong.</p>
+  </header>
+
+  <nav>
+    <a href="#workouts">Workout Plans</a>
+    <a href="#classes">Class Timings</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="workouts" class="content">
+    <h2>Workout Plans</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Beginner Plan</h3>
+        <p>Perfect for newcomers. Focuses on basic strength and flexibility.</p>
+      </div>
+      <div class="card">
+        <h3>Weight Loss Plan</h3>
+        <p>High-intensity workouts designed to burn fat efficiently.</p>
+      </div>
+      <div class="card">
+        <h3>Muscle Gain Plan</h3>
+        <p>Strength training to build muscle and improve endurance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="classes" class="content">
+    <h2>Class Timings</h2>
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>Time</th>
+        <th>Class</th>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>7:00 AM - 8:00 AM</td>
+        <td>Cardio Blast</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>6:00 PM - 7:00 PM</td>
+        <td>Strength Training</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>7:00 AM - 8:00 AM</td>
+        <td>Yoga Flow</td>
+      </tr>
+    </table>
+  </section>
+
+  <footer id="contact">
+    <p>Location: FitLife Studio, Main Street, Mumbai</p>
+    <p>Contact No: +91 98765 43210 | Email: info@fitlife.com</p>
+    <p>&copy; 2025 FitLife Studio</p>
+  </footer>
+
+</body>
+</html>
